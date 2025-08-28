@@ -1,2 +1,1 @@
-LODA LASAN
-Bhadwa College
+
